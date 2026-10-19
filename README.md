@@ -222,7 +222,7 @@ Production-ready full-stack e-commerce platform featuring authentication, sessio
 
 ---
 
-### ⚖️ AI Legal Case Retrieval System
+### ⚖️ AI Legal Case Retrieval and Decesion Making System
 
 **Python · FAISS · NLP · FastAPI**
 
@@ -232,7 +232,7 @@ RAG-based legal retrieval system designed for semantic search across a large col
 
 ---
 
-### 🌾 AI Agriculture Assistant
+### 🌾 AI Agriculture Assistant-ARVR-PLANT DISEASE DETECTION
 
 **Python · CNN · TensorFlow · Computer Vision**
 
@@ -246,7 +246,7 @@ Agricultural AI platform featuring:
 
 ---
 
-### 🧾 GST Compliance AI
+### 🧾 GST Compliance AI for SMSE
 
 **AI · OCR · Automation · APIs**
 
