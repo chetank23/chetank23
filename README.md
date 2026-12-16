@@ -357,7 +357,7 @@ Building practical solutions through continuous experimentation and engineering.
 <tr>
 <td valign="top">
 
-### 🤖 AI/ML Intern — Infiposts Pvt. Ltd.
+### 🤖 AI/ML Intern — Infipost's Pvt. Ltd.
 
 **November 2026 – Present**
 
@@ -374,7 +374,7 @@ Working on AI/ML engineering and model integration within the Infipost product e
 <tr>
 <td valign="top">
 
-### 🌐 Web Developer Intern — Dev Creations
+### 🌐 Web Developer Intern — Dev Creations and Solutions
 
 **August 2025 – March 2026**
 
