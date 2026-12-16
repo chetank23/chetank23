@@ -1,170 +1,162 @@
+<!-- ======================= HERO SECTION ======================= -->
 
-\<table width="100%">
-\<tr>
-\<td width="70%" valign="middle">
+<table width="100%">
+<tr>
+<td width="70%" valign="middle">
 
-# 👋 Hi, I'm Chetan Kumar
+# 👋 Hey, I'm Chetan Kumar
 
-### AI Systems • Software Engineering
+### AI & Data Science Student | Software Engineer
 
-Building intelligent systems, engineering scalable applications, and transforming ideas into practical solutions.
+Building intelligent systems, scalable applications and turning ideas into real-world products. 🚀
 
-**AI/ML Engineer | Agentic AI | Full-Stack Developer | Data Engineering**
+**🤖 Generative AI · Agentic AI · Machine Learning**  
+**📊 Data Engineering · RAG · NLP · Computer Vision**  
+**🌐 Full-Stack Development · Backend Engineering · Cloud**
 
-🤖 Generative AI · Agentic AI · RAG · Machine Learning
+<br/>
 
-📊 Data Engineering · NLP · Computer Vision
+<a href="https://github.com/chetank23">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/chetank23/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-🌐 Full-Stack Development · Backend Engineering · Cloud
+</td>
+<td width="30%" align="center" valign="middle">
 
-\<br>
+<img src="https://media.tenor.com/JmtDyPWNiKAAAAAj/9578-walking.gif" width="220px" alt="Walking Pixel Robot"/>
 
-\<a href="[https://github.com/chetank23](https://github.com/chetank23)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/chetank23/](https://www.linkedin.com/in/chetank23/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-
-\</td>
-
-\<td width="30%" align="center" valign="middle">
-
-\<img
-src="[https://media.tenor.com/JmtDyPWNiKAAAAAj/9578-walking.gif](https://media.tenor.com/JmtDyPWNiKAAAAAj/9578-walking.gif)"
-width="220px"
-alt="Walking Pixel Robot"
-/>
-
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **B.Tech Artificial Intelligence and Data Science student at REVA University, Bengaluru (2023–2027)**, focused on building intelligent software systems at the intersection of artificial intelligence, data, and software engineering.
+I'm a **B.Tech Artificial Intelligence & Data Science student at REVA University, Bengaluru (2023–2027)** with a strong interest in building intelligent software systems and production-oriented applications.
 
-My work spans the development lifecycle — from designing architectures and engineering backend systems to integrating AI capabilities and deploying applications.
+I work at the intersection of **Artificial Intelligence, Software Engineering and Data Engineering**, focusing on developing practical solutions that combine intelligent automation with scalable application architecture.
 
-I have worked on:
+### What I Do
 
-- **AI Engineering:** LLMs, RAG pipelines, Agentic AI, NLP and Computer Vision.
-- **Software Engineering:** Full-stack applications, REST APIs, backend architecture and database design.
-- **Data Engineering:** ETL pipelines, data processing, SQL and information retrieval.
-- **Research & Innovation:** Applied AI research, experimentation and intelligent automation.
+- 🤖 **AI Engineering:** Generative AI, LLMs, Agentic AI, RAG, NLP and Computer Vision.
+- ⚙️ **Backend Engineering:** REST APIs, authentication, database architecture and system integration.
+- 📊 **Data Engineering:** ETL pipelines, data processing, SQL and information retrieval.
+- 🌐 **Full-Stack Development:** Building and deploying end-to-end web applications.
+- 🔬 **Research & Experimentation:** Model evaluation, AI research and intelligent automation.
 
-I believe in building technology that solves actual problems, not just demonstrating concepts.
-
-> Build with purpose. Engineer with precision. Keep improving. 🚀
+**My approach:** Understand the problem → Design the system → Build → Test → Deploy → Improve.
 
 ---
 
-## ⚡ Technical Expertise
+## ⚡ Areas of Expertise
 
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 AI & Machine Learning
+### 🤖 Artificial Intelligence
 
-- Generative AI & LLM Integration
+- Generative AI & LLMs
 - Agentic AI & Tool Calling
 - Retrieval-Augmented Generation
+- LangGraph & Multi-Agent Systems
 - Natural Language Processing
 - Computer Vision
 - Semantic Search
-- Model Integration & Evaluation
 - OCR & Document Intelligence
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 📊 Data & Engineering
+### 📊 Data Engineering
 
 - Python & SQL
-- Data Processing & Analytics
 - ETL Pipeline Development
+- Data Processing & Analytics
 - Data Modelling
 - PySpark
 - Database Design
-- API Development
-- Backend Architecture
+- Data Integration
+- Information Retrieval
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🌐 Software Development
+### 🌐 Software Engineering
 
 - React & TypeScript
-- Node.js & Express
+- Node.js & Express.js
 - FastAPI & Flask
-- RESTful APIs
-- Full-Stack Development
+- REST API Development
+- Full-Stack Applications
+- Backend Architecture
 - Authentication & Integration
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ☁️ Infrastructure & Tools
+### ☁️ Cloud & Infrastructure
 
-- Git & GitHub
 - Docker
-- AWS & Azure
-- Vercel & Render
-- PostgreSQL & Supabase
+- Git & GitHub
 - CI/CD
+- AWS & Microsoft Azure
+- PostgreSQL & Supabase
+- Vercel & Render
 - Postman
 - Figma
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,java,c,cpp](https://skillicons.dev/icons?i=python,javascript,typescript,java,c,cpp)" alt="Programming Languages"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,c,cpp" />
+</p>
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind,vite](https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind,vite)" alt="Frontend Technologies"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind,vite" />
+</p>
 
 ### Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask)" alt="Backend Technologies"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+</p>
 
 ### AI / ML & Data Science
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv)" alt="AI and Machine Learning"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
 
-`OpenAI` · `Gemini` · `Hugging Face` · `RAG` · `FAISS` · `NLP` · `OCR` · `Pandas` · `NumPy` · `PySpark`
+`OpenAI` · `Gemini` · `Hugging Face` · `LangGraph` · `FAISS` · `RAG` · `NLP` · `OCR` · `Pandas` · `NumPy` · `PySpark`
 
 ### Databases & Storage
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase)" alt="Databases"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase" />
+</p>
 
-### Cloud, DevOps & Development Tools
+### Cloud, DevOps & Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,git,github,aws,azure,vercel,netlify,postman,figma](https://skillicons.dev/icons?i=docker,git,github,aws,azure,vercel,netlify,postman,figma)" alt="Tools and Infrastructure"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=docker,git,github,aws,azure,vercel,netlify,postman,figma" />
+</p>
 
 ---
 
@@ -174,13 +166,14 @@ I believe in building technology that solves actual problems, not just demonstra
 
 **React · TypeScript · FastAPI · PostgreSQL · LangGraph · OR-Tools**
 
-An intelligent campus management platform designed to streamline academic operations through role-based access, AI agents and automated timetable generation.
+An intelligent campus management platform designed to automate academic operations through multi-agent AI architecture and timetable optimization.
 
 - Multi-agent architecture for campus assistance.
 - Role-based student, faculty and administrator workflows.
-- Automated timetable optimization using Google OR-Tools.
+- Automated timetable generation using Google OR-Tools.
 - PostgreSQL-backed academic management system.
 - Timetable review, publishing and management workflows.
+- REST API architecture and structured backend services.
 
 ---
 
@@ -188,15 +181,15 @@ An intelligent campus management platform designed to streamline academic operat
 
 **React · Node.js · Express.js · MySQL**
 
-A live direct-to-consumer e-commerce platform built to support digital product sales and business operations.
+A production-deployed direct-to-consumer e-commerce platform.
 
 - Full-stack application development.
 - Authentication and session management.
 - REST API integration.
 - Relational database architecture.
-- Deployment and production integration.
+- Production deployment and integration.
 
-🌐 **Live:** [tridalanutrafood.com](https://tridalanutrafood.com)
+🌐 **Live Website:** [tridalanutrafood.com](https://tridalanutrafood.com)
 
 ---
 
@@ -204,12 +197,13 @@ A live direct-to-consumer e-commerce platform built to support digital product s
 
 **Python · FAISS · NLP · FastAPI · RAG**
 
-An AI-powered legal document retrieval system designed to improve access to legal information through semantic search and retrieval-augmented generation.
+An AI-powered legal document retrieval system designed to improve legal information discovery through semantic search.
 
 - Processing and indexing 26K+ legal documents.
 - Semantic document retrieval.
 - Vector-based search using FAISS.
 - Context-aware legal information retrieval.
+- Retrieval-Augmented Generation architecture.
 
 ---
 
@@ -222,7 +216,7 @@ An AI-driven agricultural solution combining computer vision and predictive inte
 - Plant disease identification using CNN.
 - Soil-related prediction.
 - Crop recommendation.
-- Reported model accuracy: 89%.
+- Reported model accuracy of 89%.
 
 ---
 
@@ -240,10 +234,9 @@ An AI-assisted billing and compliance platform designed to simplify business doc
 
 ---
 
-## 💼 Experience & Professional Engagement
+## 💼 Professional Experience
 
 ### AI/ML Intern — Infiposts Pvt. Ltd.
-
 *November 2026 – Present*
 
 Working on AI/ML engineering and model integration within the Infipost product ecosystem.
@@ -252,15 +245,14 @@ Working on AI/ML engineering and model integration within the Infipost product e
 - Agent execution and tool-calling workflows.
 - RAG and information retrieval improvements.
 - Model benchmarking and token consumption analysis.
+- AI pipeline evaluation and optimization.
 
 ### Web Developer Intern — Dev Creations
-
 *August 2025 – March 2026*
 
 Worked on web development and application implementation.
 
 ### Research Intern — CEGIS
-
 *May 2025 – June 2025*
 
 Participated in research-oriented activities and technical exploration.
@@ -271,7 +263,7 @@ Participated in research-oriented activities and technical exploration.
 
 - 🥈 **2nd Runner-Up** — IOTOPIA Hackathon 2025.
 - 🏆 **Top 10 Teams** — SJBIT Axiom Hackathon.
-- 📄 **Published Research** — Tech War in the Contemporary World: Case Study of Neuro Cyber Warfare.
+- 📄 **Published Research Article** — Tech War in the Contemporary World: Case Study of Neuro Cyber Warfare.
 - 📜 **NPTEL–SWAYAM Certified** — The Art of C Programming.
 - 🤖 **Copado AI Certification**.
 
@@ -279,64 +271,33 @@ Participated in research-oriented activities and technical exploration.
 
 ## 🎨 Leadership & Community
 
-**Design Team Lead — Cybersecurity Club, REVA University**
+### Design Team Lead — Cybersecurity Club, REVA University
 
-Contributing to visual communication, branding and creative initiatives within the university's cybersecurity community.
+Contributing to branding, visual communication, creative initiatives and digital experiences within the university's cybersecurity community.
 
-**Design Team Lead — Google Developer Student Clubs (GDSC), REVA University**
+### Design Team Lead — Google Developer Student Clubs (GDSC), REVA University
 
-Previously involved in design operations, digital branding, event creatives and community engagement.
+Led design operations, branding initiatives, event creatives and visual communication for the developer community.
 
 ---
 
 ## ⚙️ Currently Exploring
 
-\<img
-src="[https://images.squarespace-cdn.com/content/v1/5ba175f0a9e0286ef432a3bf/1545322538564-4I67FZTH2E3OT56JMWQF/battlebot_idle-3.gif?format=1000w](https://images.squarespace-cdn.com/content/v1/5ba175f0a9e0286ef432a3bf/1545322538564-4I67FZTH2E3OT56JMWQF/battlebot_idle-3.gif?format=1000w)"
-width="180px"
-alt="BattleBot"
-/>
+<img src="https://images.squarespace-cdn.com/content/v1/5ba175f0a9e0286ef432a3bf/1545322538564-4I67FZTH2E3OT56JMWQF/battlebot_idle-3.gif?format=1000w" width="180px" alt="BattleBot"/>
 
 **BUILD MODE**
 
-`IDEATE → ARCHITECT → BUILD → TEST → DEPLOY`
-
-Currently exploring:
-
-- Advanced Agentic AI architectures.
-- Multi-agent orchestration and LangGraph.
-- RAG optimization and evaluation.
-- Local LLM deployment and benchmarking.
-- Scalable backend and data engineering systems.
-- Production-grade AI applications.
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chetank23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=chetank23\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chetank23&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=chetank23\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
-
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=chetank23&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=chetank23\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
-
-\<p align="center"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=chetank23&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=chetank23\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Graph"/> \</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in collaborating on meaningful projects involving AI, software engineering, data systems and emerging technologies.
-
-\<p align="center">
-\<a href="[https://github.com/chetank23](https://github.com/chetank23)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/chetank23/](https://www.linkedin.com/in/chetank23/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\</p>
-
-\<p align="center">
-\<b>Thanks for visiting my profile!\</b>
-\<br/>
-\<sub>Building today. Engineering tomorrow. 🚀\</sub>
-\</p>
+```text
+IDEATE
+   ↓
+ARCHITECT
+   ↓
+BUILD
+   ↓
+INTEGRATE
+   ↓
+TEST
+   ↓
+DEPLOY
+   ↓
+IMPROVE
