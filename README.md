@@ -263,8 +263,6 @@ A production-deployed Direct-to-Consumer e-commerce platform designed to support
 
 `React` `Node.js` `Express.js` `MySQL`
 
-🌐 **[Visit Live Website](https://tridalanutrafood.com)**
-
 </td>
 </tr>
 <tr>
